@@ -1,0 +1,238 @@
+/* ================================
+   INDBOILER HOME
+   Previous UI + New Colors
+================================ */
+
+.app {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* HEADER */
+
+.header {
+  background: #1c1917;
+  color: white;
+  padding: 22px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.logo span {
+  display: block;
+  margin-top: 5px;
+  color: #d6d3d1;
+  font-size: 12px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  color: #e7e5e4;
+}
+
+.status {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+/* MAIN */
+
+.main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 55px 45px;
+}
+
+/* HERO */
+
+.hero-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 45px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+}
+
+.eyebrow {
+  color: #ea580c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.hero-section h1 {
+  color: #1c1917;
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.description {
+  color: #64748b;
+  max-width: 720px;
+  line-height: 1.7;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+/* PROBLEM CARDS */
+
+.problems {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.problem-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  transition: 0.2s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-3px);
+  border-color: #fb923c;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+}
+
+.problem-card .icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffedd5;
+  border-radius: 10px;
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.problem-card h3 {
+  color: #1c1917;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.problem-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ACTIONS */
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.action-button,
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  color: #1e293b;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  transition: 0.2s ease;
+}
+
+.action-button:hover,
+.actions button:hover {
+  transform: translateY(-2px);
+  border-color: #ea580c;
+  box-shadow: 0 7px 20px rgba(15, 23, 42, 0.1);
+}
+
+.action-button > span,
+.actions button > span {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffedd5;
+  border-radius: 10px;
+  font-size: 21px;
+}
+
+.action-button strong,
+.actions button strong {
+  display: block;
+  color: #1c1917;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.action-button small,
+.actions button small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* HOVER TEXT */
+
+.action-button:hover strong,
+.actions button:hover strong {
+  color: #ea580c;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+  .header {
+    padding: 20px 25px;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .main {
+    padding: 30px 20px;
+  }
+
+  .hero-section {
+    padding: 30px;
+  }
+
+  .hero-section h1 {
+    font-size: 28px;
+  }
+
+  .problems {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}
