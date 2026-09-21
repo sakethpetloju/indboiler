@@ -1,120 +1,306 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import './App.css'
+
 import AshDeposition from './pages/AshDeposition'
 import ComponentDashboard from './pages/ComponentDashboard'
+import ComponentDetails from './pages/ComponentDetails'
+import Problem from './pages/Problem'
+
 
 function Home() {
   return (
-    <div className="app">
+    <div className="home-page">
 
-      <header className="header">
-        <div className="logo">
-          <h2>INDBOILER</h2>
-          <span>Industrial Boiler Intelligence</span>
+      {/* ================================
+          NAVBAR
+      ================================= */}
+
+      <header className="home-navbar">
+
+        <div className="home-logo">
+          <span className="logo-mark">∿</span>
+          <span>NeuSpaarX</span>
         </div>
 
-        <div className="header-right">
-          <span>Plant 01</span>
-          <span className="status">● Running</span>
-        </div>
-      </header>
 
-      <main className="main">
+        <nav className="home-nav">
 
-        <section className="hero-section">
-          <p className="eyebrow">BOILER INTELLIGENCE PLATFORM</p>
-
-          <h1>
-            Understand Your Boiler.
-            <br />
-            Prevent Problems Before They Happen.
-          </h1>
-
-          <p className="description">
-            Monitor boiler health, identify root causes, detect risks,
-            and take proactive action using intelligent analytics.
-          </p>
-        </section>
-
-        <section className="problems">
-
-          <div className="problem-card">
-            <div className="icon">🔥</div>
-            <h3>Ash Deposition</h3>
-            <p>
-              Monitor ash accumulation and understand its impact
-              on heat transfer and boiler efficiency.
-            </p>
-          </div>
-
-          <div className="problem-card">
-            <div className="icon">⚠️</div>
-            <h3>Tube Leakage</h3>
-            <p>
-              Identify leakage risks and detect potential failures
-              before they affect boiler operations.
-            </p>
-          </div>
-
-          <div className="problem-card">
-            <div className="icon">📉</div>
-            <h3>Efficiency Loss</h3>
-            <p>
-              Track boiler and component efficiency and identify
-              areas requiring attention.
-            </p>
-          </div>
-
-        </section>
-
-        <section className="actions">
-
-          <Link to="/ash-deposition" className="action-button">
-            <span>📊</span>
-            <div>
-              <strong>View Analytics</strong>
-              <small>Ash Deposition Analysis</small>
-            </div>
+          <Link to="/" className="active">
+            Home
           </Link>
 
-          <button>
-            <span>💧</span>
+          <Link to="/problem">
+            Problem
+          </Link>
+
+          <Link to="/dashboard">
+            Dashboard
+          </Link>
+
+          <Link to="/">
+            Solution
+          </Link>
+
+        </nav>
+
+      </header>
+
+
+      {/* ================================
+          HERO
+      ================================= */}
+
+      <section className="hero">
+
+        <div className="hero-overlay"></div>
+
+        <div className="hero-content">
+
+          <h1>
+            Predict Ash Fouling and{' '}
+            <span>Steam Leakage</span>
+            <br />
+            Before They Impact
+            <br />
+            Production
+          </h1>
+
+
+          <p>
+            AI-based predictive monitoring platform for industrial
+            boilers to reduce downtime, improve efficiency, and
+            maximize savings with precision engineering.
+          </p>
+
+
+          <div className="hero-buttons">
+
+            <Link
+              to="/dashboard"
+              className="primary-button"
+            >
+              Explore Dashboard
+            </Link>
+
+
+            <button className="secondary-button">
+              Know about Boiler
+            </button>
+
+          </div>
+
+
+          <div className="hero-features">
+
             <div>
-              <strong>Leakage Reports</strong>
-              <small>Tube Leakage Analysis</small>
+              <span>♧</span>
+              AI POWERED
             </div>
-          </button>
 
-          <Link to="/dashboard" className="action-button">
-  <span>📈</span>
-  <div>
-    <strong>Explore Dashboard</strong>
-    <small>Component-wise Analysis</small>
-  </div>
-</Link>
-
-          <button>
-            <span>🏭</span>
             <div>
-              <strong>Know Boiler</strong>
-              <small>Boiler Quick Introduction</small>
+              <span>▰</span>
+              PREDICTIVE MAINTENANCE
             </div>
-          </button>
 
-        </section>
+            <div>
+              <span>▣</span>
+              INDUSTRY 4.0
+            </div>
 
-      </main>
+            <div>
+              <span>♢</span>
+              ENTERPRISE READY
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      {/* ================================
+          CHALLENGES
+      ================================= */}
+
+      <section className="challenges">
+
+        <h2>
+          Critical Challenges in Industrial Boilers
+        </h2>
+
+        <div className="section-line"></div>
+
+
+        <div className="challenge-grid">
+
+          {/* Ash Deposition */}
+
+          <div className="challenge-card featured">
+
+            <div className="challenge-icon">
+              ♨
+            </div>
+
+            <h3>
+              Ash Deposition
+            </h3>
+
+            <p>
+              Ash / slag build-up on heat transfer surfaces
+              reduces heat transfer, increases fuel consumption
+              and causes unplanned shutdowns.
+            </p>
+
+            <Link to="/ash-deposition">
+              View Analytics
+            </Link>
+
+          </div>
+
+
+          {/* Steam Leakage */}
+
+          <div className="challenge-card">
+
+            <div className="challenge-icon light">
+              ≋
+            </div>
+
+            <h3>
+              Steam Leakage
+            </h3>
+
+            <p>
+              Tube degradation and leaks lead to pressure loss,
+              reduced efficiency and high maintenance cost
+              across the thermal cycle.
+            </p>
+
+            <Link to="/dashboard">
+              Leakage Reports
+            </Link>
+
+          </div>
+
+
+          {/* Financial Impact */}
+
+          <div className="challenge-card">
+
+            <div className="challenge-icon light">
+              ▣
+            </div>
+
+            <h3>
+              Financial Impact
+            </h3>
+
+            <strong className="financial-value">
+              ₹5–8 Cr
+            </strong>
+
+            <p>
+              Annual financial exposure per plant.
+              Mitigate risks through real-time AI
+              and predictive alerts.
+            </p>
+
+            <small>
+              Data source
+              <br />
+              Bureau of Energy Efficiency (BEE)
+            </small>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      {/* ================================
+          FOOTER
+      ================================= */}
+
+      <footer className="home-footer">
+
+        <div className="footer-brand">
+
+          <h2>
+            NeuSpaarX
+          </h2>
+
+          <p>
+            Engineering the future of industrial
+            efficiency through high-precision AI
+            and predictive monitoring technologies.
+          </p>
+
+          <div className="social-icons">
+            <span>↗</span>
+            <span>◎</span>
+          </div>
+
+        </div>
+
+
+        <div className="footer-column">
+
+          <h3>Product</h3>
+
+          <span>Predictive Analytics</span>
+          <span>Boiler HMI</span>
+          <span>Risk Assessment</span>
+          <span>Maintenance Scheduler</span>
+
+        </div>
+
+
+        <div className="footer-column">
+
+          <h3>Company</h3>
+
+          <span>About Us</span>
+          <span>SLA Agreement</span>
+          <span>Security Architecture</span>
+          <span>Contact Support</span>
+
+        </div>
+
+
+        <div className="footer-column">
+
+          <h3>Legal</h3>
+
+          <span>Privacy Policy</span>
+          <span>Terms of Service</span>
+          <span>Ethics Guidelines</span>
+
+        </div>
+
+
+        <div className="footer-bottom">
+          © 2026 NeuSpaarX. Advanced Industrial Intelligence for Global Enterprise.
+        </div>
+
+      </footer>
 
     </div>
   )
 }
 
+
 function App() {
   return (
     <BrowserRouter>
+
       <Routes>
 
-        <Route path="/" element={<Home />} />
+        <Route
+          path="/"
+          element={<Home />}
+        />
 
         <Route
           path="/ash-deposition"
@@ -126,9 +312,21 @@ function App() {
           element={<ComponentDashboard />}
         />
 
+        <Route
+          path="/problem"
+          element={<Problem />}
+        />
+
+        <Route
+          path="/component/:component"
+          element={<ComponentDetails />}
+        />
+
       </Routes>
+
     </BrowserRouter>
   )
 }
+
 
 export default App

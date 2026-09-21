@@ -1,238 +1,595 @@
-/* ================================
-   INDBOILER HOME
-   Previous UI + New Colors
-================================ */
+/* =========================================
+   INDBOILER / NEUSPAARX HOME PAGE
+========================================= */
 
-.app {
+* {
+  box-sizing: border-box;
+}
+
+.home-page {
   min-height: 100vh;
-  background: #f8fafc;
-  color: #1e293b;
+  background: #ffffff;
+  color: #111827;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-/* HEADER */
 
-.header {
-  background: #1c1917;
-  color: white;
-  padding: 22px 50px;
+/* =========================================
+   NAVBAR
+========================================= */
+
+.home-navbar {
+  height: 84px;
+  background: #ffffff;
+
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  align-items: center;
+
+  padding: 0 55px;
+
+  position: relative;
+  z-index: 10;
 }
 
-.logo h2 {
-  margin: 0;
-  font-size: 24px;
-  letter-spacing: 1px;
-  color: #ffffff;
-}
-
-.logo span {
-  display: block;
-  margin-top: 5px;
-  color: #d6d3d1;
-  font-size: 12px;
-}
-
-.header-right {
+.home-logo {
   display: flex;
   align-items: center;
-  gap: 20px;
-  font-size: 13px;
-  color: #e7e5e4;
-}
+  gap: 7px;
 
-.status {
-  color: #22c55e;
+  color: #2454a6;
+  font-size: 23px;
   font-weight: 600;
 }
 
-/* MAIN */
-
-.main {
-  max-width: 1250px;
-  margin: auto;
-  padding: 55px 45px;
-}
-
-/* HERO */
-
-.hero-section {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  padding: 45px;
-  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
-}
-
-.eyebrow {
-  color: #ea580c;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  margin-bottom: 15px;
-}
-
-.hero-section h1 {
-  color: #1c1917;
+.logo-mark {
   font-size: 38px;
-  line-height: 1.2;
-  margin: 0;
+  line-height: 1;
+  font-weight: 700;
+  transform: rotate(-10deg);
 }
 
-.description {
-  color: #64748b;
-  max-width: 720px;
-  line-height: 1.7;
-  margin-top: 18px;
-  font-size: 15px;
+.home-nav {
+  display: flex;
+  align-items: center;
+  gap: 36px;
 }
 
-/* PROBLEM CARDS */
+.home-nav a {
+  text-decoration: none;
+  color: #111111;
+  font-size: 14px;
+  font-weight: 500;
 
-.problems {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-top: 30px;
-}
+  padding: 8px 0;
 
-.problem-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 25px;
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
   transition: 0.2s ease;
 }
 
-.problem-card:hover {
-  transform: translateY(-3px);
-  border-color: #fb923c;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+.home-nav a:hover {
+  color: #2454a6;
 }
 
-.problem-card .icon {
-  width: 45px;
-  height: 45px;
+.home-nav a.active {
+  color: #2454a6;
+  border-bottom: 2px solid #2454a6;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+  position: relative;
+
+  min-height: 410px;
+
+  display: flex;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 18, 35, 0.96) 0%,
+      rgba(5, 18, 35, 0.88) 42%,
+      rgba(5, 18, 35, 0.62) 100%
+    ),
+    url("https://images.unsplash.com/photo-1581093458791-9d42e3c5a6c4?auto=format&fit=crop&w=1600&q=80");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(4, 17, 32, 0.45),
+      rgba(4, 17, 32, 0.15)
+    );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1250px;
+
+  margin: auto;
+
+  padding: 20px 55px 30px;
+}
+
+.hero-content h1 {
+  margin: 0;
+
+  max-width: 720px;
+
+  color: #ffffff;
+
+  font-size: 38px;
+  line-height: 1.18;
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+}
+
+.hero-content h1 span {
+  color: #55a2ff;
+}
+
+.hero-content p {
+  max-width: 650px;
+
+  margin: 12px 0 18px;
+
+  color: #aeb9c8;
+
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.primary-button,
+.secondary-button {
+  border: none;
+  border-radius: 6px;
+
+  padding: 11px 16px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.primary-button {
+  background: #08b9e9;
+  color: #ffffff;
+}
+
+.primary-button:hover {
+  background: #079fc9;
+}
+
+.secondary-button {
+  background: #08b9e9;
+  color: #ffffff;
+}
+
+.secondary-button:hover {
+  background: #079fc9;
+}
+
+
+/* =========================================
+   HERO FEATURES
+========================================= */
+
+.hero-features {
+  display: flex;
+  align-items: center;
+
+  gap: 30px;
+
+  margin-top: 78px;
+
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  max-width: 820px;
+}
+
+.hero-features div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #b6c0cc;
+
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+.hero-features span {
+  color: #00e5b0;
+  font-size: 16px;
+}
+
+
+/* =========================================
+   CHALLENGES
+========================================= */
+
+.challenges {
+  padding: 42px 50px 70px;
+
+  max-width: 1250px;
+
+  margin: auto;
+}
+
+.challenges h2 {
+  margin: 0;
+
+  text-align: center;
+
+  color: #111827;
+
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.section-line {
+  width: 72px;
+  height: 3px;
+
+  margin: 18px auto 40px;
+
+  background: #08b9e9;
+}
+
+
+/* =========================================
+   CHALLENGE CARDS
+========================================= */
+
+.challenge-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.challenge-card {
+  min-height: 270px;
+
+  padding: 25px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 9px;
+
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.challenge-card.featured {
+  background:
+    linear-gradient(
+      145deg,
+      #2c4f99,
+      #07152e
+    );
+
+  border: none;
+
+  color: #ffffff;
+}
+
+.challenge-icon {
+  width: 43px;
+  height: 43px;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #ffedd5;
-  border-radius: 10px;
-  font-size: 21px;
+
+  background: #08b9e9;
+
+  border-radius: 7px;
+
+  color: #06213c;
+
+  font-size: 22px;
+
   margin-bottom: 18px;
 }
 
-.problem-card h3 {
-  color: #1c1917;
+.challenge-icon.light {
+  background: #f0f4f9;
+  color: #172033;
+}
+
+.challenge-card h3 {
+  margin: 0 0 9px;
+
   font-size: 17px;
-  margin: 0 0 10px;
+
+  color: #111827;
 }
 
-.problem-card p {
-  color: #64748b;
-  font-size: 13px;
-  line-height: 1.6;
+.challenge-card.featured h3 {
+  color: #ffffff;
+}
+
+.challenge-card p {
   margin: 0;
+
+  color: #4b5563;
+
+  font-size: 13px;
+  line-height: 1.55;
 }
 
-/* ACTIONS */
-
-.actions {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-  margin-top: 30px;
+.challenge-card.featured p {
+  color: #9caac0;
 }
 
-.action-button,
-.actions button {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 20px;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  color: #1e293b;
+.challenge-card a {
+  margin-top: auto;
+
+  color: #00bde9;
+
   text-decoration: none;
-  cursor: pointer;
-  text-align: left;
-  font-family: inherit;
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
-  transition: 0.2s ease;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+
+  padding-top: 20px;
 }
 
-.action-button:hover,
-.actions button:hover {
-  transform: translateY(-2px);
-  border-color: #ea580c;
-  box-shadow: 0 7px 20px rgba(15, 23, 42, 0.1);
+.challenge-card a:hover {
+  text-decoration: underline;
 }
 
-.action-button > span,
-.actions button > span {
-  width: 45px;
-  height: 45px;
-  min-width: 45px;
+.financial-value {
+  display: block;
+
+  margin: 3px 0 3px;
+
+  color: #2d57aa;
+
+  font-size: 25px;
+}
+
+.challenge-card small {
+  margin-top: auto;
+
+  color: #88a0c7;
+
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.home-footer {
+  position: relative;
+
+  min-height: 360px;
+
+  padding: 60px 55px 70px;
+
+  background: #091321;
+
+  color: #ffffff;
+
+  display: grid;
+
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+
+  gap: 60px;
+}
+
+.footer-brand h2 {
+  margin: 0 0 20px;
+
+  color: #08b9e9;
+
+  font-size: 25px;
+}
+
+.footer-brand p {
+  max-width: 220px;
+
+  margin: 0;
+
+  color: #788596;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.social-icons {
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 20px;
+}
+
+.social-icons span {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+
+  background: #172232;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #ffedd5;
-  border-radius: 10px;
-  font-size: 21px;
-}
 
-.action-button strong,
-.actions button strong {
-  display: block;
-  color: #1c1917;
+  color: #ffffff;
+
   font-size: 14px;
-  margin-bottom: 4px;
 }
 
-.action-button small,
-.actions button small {
-  color: #64748b;
-  font-size: 12px;
+.footer-column {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
 }
 
-/* HOVER TEXT */
+.footer-column h3 {
+  margin: 0 0 5px;
 
-.action-button:hover strong,
-.actions button:hover strong {
-  color: #ea580c;
+  color: #ffffff;
+
+  font-size: 14px;
 }
 
-/* MOBILE */
+.footer-column span {
+  color: #788596;
 
-@media (max-width: 800px) {
-  .header {
-    padding: 20px 25px;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  position: absolute;
+
+  left: 55px;
+  right: 55px;
+  bottom: 18px;
+
+  color: #4f5d6f;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+
+  .home-navbar {
+    padding: 0 25px;
   }
 
-  .header-right {
-    display: none;
+  .home-nav {
+    gap: 16px;
   }
 
-  .main {
-    padding: 30px 20px;
+  .hero-content {
+    padding: 35px 25px;
   }
 
-  .hero-section {
-    padding: 30px;
+  .hero-content h1 {
+    font-size: 32px;
   }
 
-  .hero-section h1 {
-    font-size: 28px;
+  .hero-features {
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 45px;
   }
 
-  .problems {
+  .challenges {
+    padding: 40px 25px 55px;
+  }
+
+  .challenge-grid {
     grid-template-columns: 1fr;
   }
 
-  .actions {
+  .home-footer {
+    grid-template-columns: 1fr 1fr;
+    padding: 45px 25px 70px;
+  }
+
+  .footer-bottom {
+    left: 25px;
+    right: 25px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .home-navbar {
+    height: auto;
+    padding: 18px 20px;
+
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .home-nav {
+    gap: 18px;
+  }
+
+  .home-nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-content h1 {
+    font-size: 29px;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-features {
+    margin-top: 45px;
+  }
+
+  .challenges h2 {
+    font-size: 27px;
+  }
+
+  .home-footer {
     grid-template-columns: 1fr;
+    gap: 35px;
   }
 }

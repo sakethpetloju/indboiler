@@ -1,322 +1,974 @@
-/* ================================
-   INDBOILER DASHBOARD
-   Modern Industrial Theme
-================================ */
+/* =========================================
+   DASHBOARD
+========================================= */
 
-
-.dashboard {
-    min-height: 100vh;
-    background: #f8fafc;
-    color: #1e293b;
-    padding-bottom: 60px;
+* {
+    box-sizing: border-box;
   }
+  
   .dashboard {
     min-height: 100vh;
-    background: #f8fafc;
-    color: #1e293b;
-    padding-bottom: 60px;
+    background: #eef3f9;
+    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
   }
   
-  /* HEADER */
   
-  .dashboard-header {
-    background: #0f172a;
-    color: white;
-    padding: 26px 50px;
+  /* =========================================
+     NAVBAR
+  ========================================= */
+  
+  .dashboard-navbar {
+    height: 84px;
+    background: #ffffff;
+  
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+  
+    padding: 0 68px;
+  
+    border-bottom: 1px solid #edf1f6;
   }
   
-  .dashboard-header h1 {
-    font-size: 27px;
-    margin: 0 0 7px;
+  .dashboard-logo {
+    display: flex;
+    align-items: center;
+  
+    gap: 7px;
+  
+    color: #2454a6;
+  
+    font-size: 25px;
+    font-weight: 500;
   }
   
-  .dashboard-header p {
-    color: #94a3b8;
-    margin: 0;
+  .dashboard-logo-mark {
+    font-size: 38px;
+    font-weight: 700;
   }
   
-  .plant-info {
+  .dashboard-navbar nav {
+    display: flex;
+    align-items: center;
+  
+    gap: 38px;
+  }
+  
+  .dashboard-navbar nav a {
+    color: #151923;
+  
+    text-decoration: none;
+  
+    font-size: 14px;
+  }
+  
+  .dashboard-navbar nav a.active {
+    color: #2454a6;
+  
+    font-weight: 700;
+  
+    border-bottom: 2px solid #2454a6;
+  
+    padding-bottom: 6px;
+  }
+  
+  
+  /* =========================================
+     MAIN CONTENT
+  ========================================= */
+  
+  .dashboard-content {
+    width: 100%;
+    max-width: 1180px;
+  
+    margin: auto;
+  
+    padding: 42px 0 30px;
+  }
+  
+  
+  /* =========================================
+     BOILER OVERVIEW
+  ========================================= */
+  
+  .boiler-overview {
+    display: grid;
+  
+    grid-template-columns:
+      1.7fr
+      0.8fr
+      0.65fr
+      0.65fr
+      0.65fr;
+  
+    align-items: center;
+  
+    gap: 14px;
+  
+    padding: 0 6px 30px;
+  }
+  
+  .boiler-name {
+    border-right: 1px solid #dfe6ef;
+  
+    padding-right: 25px;
+  }
+  
+  .boiler-name > span {
+    display: block;
+  
+    color: #9baac0;
+  
+    font-size: 8px;
+  
+    letter-spacing: 1px;
+  }
+  
+  .boiler-name h1 {
+    margin: 4px 0 3px;
+  
+    color: #172033;
+  
+    font-size: 17px;
+  }
+  
+  .boiler-name p {
+    margin: 0 0 8px;
+  
+    color: #8291a5;
+  
+    font-size: 9px;
+  }
+  
+  .boiler-name small {
+    display: inline-block;
+  
+    padding: 4px 9px;
+  
+    border-radius: 10px;
+  
+    background: #dceaff;
+  
+    color: #2454a6;
+  
+    font-size: 7px;
+  
+    letter-spacing: 1px;
+  }
+  
+  .efficiency-main {
+    padding-left: 2px;
+  }
+  
+  .efficiency-main span,
+  .small-stat span {
+    display: block;
+  
+    color: #9baac0;
+  
+    font-size: 7px;
+  
+    line-height: 1.3;
+  
+    letter-spacing: 0.6px;
+  }
+  
+  .efficiency-main strong {
+    display: block;
+  
+    margin-top: 4px;
+  
+    color: #2454a6;
+  
+    font-size: 26px;
+  }
+  
+  .small-stat {
+    min-height: 64px;
+  
+    padding: 11px;
+  
+    background: #ffffff;
+  
+    border-radius: 7px;
+  
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
-    gap: 7px;
+    justify-content: center;
+  
+    box-shadow: 0 2px 8px rgba(30, 60, 100, 0.04);
   }
   
-  .plant-info strong {
-    font-size: 15px;
-  }
+  .small-stat strong {
+    margin-top: 5px;
   
-  .plant-info span {
-    color: #22c55e;
-    font-size: 13px;
-    font-weight: 600;
-  }
+    color: #2454a6;
   
-  /* MAIN */
-  
-  .dashboard-main {
-    max-width: 1350px;
-    margin: auto;
-    padding: 35px 45px;
-  }
-  
-  /* KPI CARDS */
-  
-  .parameter-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-  }
-  
-  .parameter-card {
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 22px;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
-  }
-  
-  .parameter-card span {
-    display: block;
-    color: #64748b;
     font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: 12px;
+  
+    line-height: 1.15;
   }
   
-  .parameter-card strong {
-    font-size: 26px;
-    color: #2563eb;
-  }
   
-  /* SECTION */
+  /* =========================================
+     BOILER MAP
+  ========================================= */
   
-  .dashboard-section {
-    margin-top: 38px;
-  }
-  
-  .dashboard-section h2 {
-    color: #0f172a;
-    font-size: 21px;
-    margin: 0 0 7px;
-  }
-  
-  .dashboard-section > p {
-    color: #64748b;
-    font-size: 14px;
-    margin-bottom: 20px;
-  }
-  
-  /* COMPONENT CARDS */
-  
-  .component-grid {
+  .boiler-map {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-  }
   
-  .component-card {
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 22px;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
-    transition: 0.2s ease;
-  }
-  
-  .component-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.10);
-  }
-  
-  .component-card h3 {
-    color: #0f172a;
-    font-size: 18px;
-    margin-bottom: 18px;
-  }
-  
-  .component-card p {
-    color: #64748b;
-    font-size: 14px;
-    margin: 9px 0;
-  }
-  
-  /* BUTTON */
-  
-  .analysis-button {
-    width: 100%;
-    margin-top: 17px;
-    padding: 11px 14px;
-    border: 0;
-    border-radius: 7px;
-    background: #2563eb;
-    color: white;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-  }
-  
-  .analysis-button:hover {
-    background: #1d4ed8;
-  }
-  
-  /* CHARTS */
-  
-  .charts-grid {
-    display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-top: 38px;
-  }
   
-  .chart-card {
+    gap: 40px;
+  
     background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 23px;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
-  }
   
-  .chart-card h2 {
-    color: #0f172a;
-    font-size: 18px;
-    margin-bottom: 7px;
-  }
-  
-  .chart-card p {
-    color: #64748b;
-    font-size: 13px;
-  }
-  
-  .chart-placeholder {
-    height: 260px;
-    margin-top: 20px;
-    border: 1px solid #e2e8f0;
     border-radius: 8px;
-    background: #f8fafc;
+  
+    padding: 42px 30px 30px;
+  
+    margin: 0 0 45px;
+  
+    box-shadow: 0 2px 12px rgba(25, 50, 90, 0.03);
+  }
+  
+  .boiler-zone {
+    position: relative;
+  
+    min-height: 340px;
+  
+    border: 1px solid #dce4ef;
+  
+    border-radius: 7px;
+  
+    padding: 48px 20px 20px;
+  }
+  
+  .boiler-zone h2 {
+    position: absolute;
+  
+    top: -10px;
+    left: 50%;
+  
+    transform: translateX(-50%);
+  
+    margin: 0;
+  
+    padding: 0 9px;
+  
+    background: #ffffff;
+  
+    color: #91a3bb;
+  
+    font-size: 12px;
+  
+    letter-spacing: 1.2px;
+  
+    white-space: nowrap;
+  }
+  
+  
+  /* =========================================
+     SUPERHEATER
+  ========================================= */
+  
+  .boiler-component {
+    width: 100%;
+  
+    height: 52px;
+  
+    display: flex;
+  
+    align-items: center;
+    justify-content: space-between;
+  
+    padding: 0 15px;
+  
+    border: 1px solid #9bb4e9;
+  
+    border-radius: 7px;
+  
+    background: #f7f9fc;
+  
+    cursor: pointer;
+  
+    color: #2454a6;
+  
+    text-align: left;
+  }
+  
+  .boiler-component:hover,
+  .back-pass-component:hover,
+  .water-wall-component:hover {
+    background: #eef4ff;
+  
+    border-color: #2454a6;
+  }
+  
+  .boiler-component div {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .boiler-component strong {
+    font-size: 14px;
+  }
+  
+  .boiler-component span {
+    margin-top: 3px;
+  
+    font-size: 6px;
+  
+    font-weight: 700;
+  }
+  
+  .boiler-component b {
+    font-size: 20px;
+  }
+  
+  
+  /* =========================================
+     WATER WALL
+  ========================================= */
+  
+  .water-wall-component {
+    position: relative;
+  
+    width: 100%;
+    height: 168px;
+  
+    margin-top: 30px;
+  
+    border: 1px solid #9bb4e9;
+  
+    border-radius: 7px;
+  
+    background:
+      repeating-linear-gradient(
+        90deg,
+        #ffffff 0px,
+        #ffffff 6px,
+        #edf2f9 7px,
+        #ffffff 9px
+      );
+  
+    cursor: pointer;
+  
+    overflow: hidden;
+  }
+  
+  .water-wall-label {
+    position: absolute;
+  
+    top: 24px;
+    left: 30px;
+  
+    width: 140px;
+  
+    padding: 14px 12px;
+  
+    border-radius: 7px;
+  
+    background: #ffffff;
+  
+    box-shadow: 0 6px 16px rgba(30, 55, 90, 0.12);
+  
+    text-align: left;
+  }
+  
+  .water-wall-label strong {
+    display: block;
+  
+    color: #2454a6;
+  
+    font-size: 24px;
+  }
+  
+  .water-wall-label span {
+    display: block;
+  
+    margin-top: 2px;
+  
+    color: #2454a6;
+  
+    font-size: 6px;
+  
+    font-weight: 700;
+  }
+  
+  .fire-icon {
+    position: absolute;
+  
+    left: 50%;
+    bottom: 25px;
+  
+    transform: translateX(-50%);
+  
+    color: #2454a6;
+  
+    font-size: 30px;
+  }
+  
+  
+  /* =========================================
+     BACK PASS
+  ========================================= */
+  
+  .back-pass {
+    display: flex;
+  
+    flex-direction: column;
+  
+    gap: 10px;
+  }
+  
+  .back-pass-component {
+    width: 100%;
+  
+    height: 62px;
+  
+    padding: 0 14px;
+  
+    display: flex;
+  
+    align-items: center;
+  
+    border: 1px solid #9bb4e9;
+  
+    border-radius: 7px;
+  
+    background: #f7f9fc;
+  
+    color: #2454a6;
+  
+    cursor: pointer;
+  
+    text-align: left;
+  }
+  
+  .back-pass-component strong {
+    font-size: 14px;
+  }
+  
+  .back-pass-component b {
+    margin-left: auto;
+  
+    font-size: 19px;
+  }
+  
+  .plus-icon {
+    margin-left: auto;
+  
+    margin-right: 13px;
+  
+    width: 30px;
+    height: 30px;
+  
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #94a3b8;
+  
+    border: 1px solid #cbd8eb;
+  
+    border-radius: 50%;
+  
+    font-size: 20px;
   }
   
-  /* RISK TIMELINE */
+  .back-pass-component .plus-icon + b {
+    margin-left: 0;
+  }
   
-  .risk-list {
+  .flue-exit {
+    margin-top: 5px;
+  
+    text-align: center;
+  
+    color: #91a3bb;
+  
+    font-size: 6px;
+  
+    letter-spacing: 1px;
+  }
+  
+  
+  /* =========================================
+     SECTION TITLE
+  ========================================= */
+  
+  .section-title {
+    margin-bottom: 14px;
+  }
+  
+  .section-title h2 {
+    margin: 0;
+  
+    color: #182235;
+  
+    font-size: 11px;
+  }
+  
+  .section-title p {
+    margin: 4px 0 0;
+  
+    color: #9aa9bc;
+  
+    font-size: 7px;
+  }
+  
+  
+  /* =========================================
+     CRITICAL CARDS
+  ========================================= */
+  
+  .critical-section {
+    margin-bottom: 30px;
+  }
+  
+  .critical-cards {
+    display: grid;
+  
+    grid-template-columns: repeat(5, 1fr);
+  
+    gap: 12px;
+  }
+  
+  .critical-card {
+    min-height: 148px;
+  
+    padding: 12px;
+  
     background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  
+    border-radius: 7px;
+  
+    box-shadow: 0 2px 8px rgba(25, 50, 90, 0.03);
   }
   
-  .risk-row {
+  .critical-card-title {
     display: flex;
-    justify-content: space-between;
+  
     align-items: center;
-    padding: 17px 22px;
-    border-bottom: 1px solid #f1f5f9;
+  
+    gap: 5px;
+  
+    color: #33415a;
+  
+    font-size: 8px;
   }
   
-  .risk-row:last-child {
-    border-bottom: none;
+  .critical-card-title > span {
+    color: #bdcbe0;
+  
+    font-size: 8px;
   }
   
-  .risk-row strong {
-    color: #334155;
-    font-size: 14px;
+  .critical-card.urgent .critical-card-title > span {
+    color: #2454a6;
   }
   
-  .risk-row span {
-    color: #f59e0b;
-    font-size: 13px;
-    font-weight: 600;
+  .critical-card-title small {
+    margin-left: auto;
+  
+    padding: 3px 5px;
+  
+    border-radius: 4px;
+  
+    background: #2454a6;
+  
+    color: #ffffff;
+  
+    font-size: 5px;
   }
   
-  /* TABLE */
+  .critical-card label {
+    display: block;
   
-  .efficiency-table {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 0;
+    margin-top: 12px;
+  
+    color: #a6b3c5;
+  
+    font-size: 5px;
+  
+    letter-spacing: 0.5px;
+  }
+  
+  .critical-card .days {
+    display: block;
+  
+    margin-top: 2px;
+  
+    color: #2454a6;
+  
+    font-size: 17px;
+  }
+  
+  .critical-card .tube-days {
+    display: block;
+  
+    margin-top: 2px;
+  
+    color: #26364f;
+  
+    font-size: 16px;
+  }
+  
+  .card-footer {
+    display: flex;
+  
+    justify-content: space-between;
+  
+    margin-top: 12px;
+  
+    padding-top: 8px;
+  
+    border-top: 1px solid #edf1f6;
+  
+    color: #9ba9bb;
+  
+    font-size: 5px;
+  }
+  
+  
+  /* =========================================
+     RISK TIMELINE
+  ========================================= */
+  
+  .risk-section {
     background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  
+    border-radius: 8px;
+  
+    padding: 25px 30px 22px;
+  
+    margin-bottom: 48px;
+  
+    box-shadow: 0 2px 10px rgba(25, 50, 90, 0.03);
   }
   
-  .efficiency-table th {
-    background: #0f172a;
-    color: white;
-    padding: 15px 18px;
-    text-align: left;
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
+  .risk-heading {
+    margin-bottom: 20px;
+  
+    color: #91a2b8;
+  
+    font-size: 7px;
+  
+    letter-spacing: 1px;
   }
   
-  .efficiency-table td {
-    padding: 15px 18px;
-    font-size: 14px;
-    color: #475569;
-    border-bottom: 1px solid #f1f5f9;
+  .risk-chart {
+    display: grid;
+  
+    grid-template-columns: 90px 1fr;
+  
+    gap: 10px;
   }
   
-  .efficiency-table tr:last-child td {
-    border-bottom: none;
+  .risk-labels {
+    display: flex;
+  
+    flex-direction: column;
+  
+    justify-content: space-between;
+  
+    height: 125px;
+  
+    padding: 2px 0;
+  
+    color: #8493a8;
+  
+    font-size: 6px;
   }
   
-  .efficiency-table tbody tr:hover {
-    background: #f8fafc;
+  .risk-bars {
+    display: flex;
+  
+    flex-direction: column;
+  
+    justify-content: space-between;
+  
+    height: 125px;
   }
   
-  /* RESPONSIVE */
+  .risk-bar {
+    height: 11px;
   
-  @media (max-width: 1000px) {
-    .parameter-grid {
+    border-radius: 1px;
+  
+    background: #a8b9dd;
+  }
+  
+  .risk-bar:first-child {
+    background: #2454a6;
+  }
+  
+  .risk-axis {
+    margin-left: 100px;
+  
+    display: flex;
+  
+    justify-content: space-between;
+  
+    margin-top: 7px;
+  
+    color: #a1afc1;
+  
+    font-size: 6px;
+  }
+  
+  .axis-title {
+    text-align: center;
+  
+    margin-top: 5px;
+  
+    color: #9eacbe;
+  
+    font-size: 6px;
+  }
+  
+  
+  /* =========================================
+     BOTTOM ANALYSIS
+  ========================================= */
+  
+  .bottom-analysis {
+    display: grid;
+  
+    grid-template-columns: 1fr 1fr;
+  
+    gap: 30px;
+  
+    margin-bottom: 45px;
+  }
+  
+  .analysis-card {
+    min-height: 190px;
+  
+    background: #ffffff;
+  
+    border-radius: 7px;
+  
+    padding: 17px;
+  
+    box-shadow: 0 2px 8px rgba(25, 50, 90, 0.03);
+  }
+  
+  .analysis-card h2 {
+    margin: 0;
+  
+    color: #182235;
+  
+    font-size: 10px;
+  }
+  
+  .analysis-card > p {
+    margin: 4px 0 10px;
+  
+    color: #8999ad;
+  
+    font-size: 6px;
+  }
+  
+  .efficiency-chart {
+    position: relative;
+  
+    height: 115px;
+  
+    border-left: 1px solid #e3e9f1;
+    border-bottom: 1px solid #e3e9f1;
+  }
+  
+  .chart-grid {
+    position: absolute;
+  
+    left: 0;
+    right: 0;
+    top: 30px;
+  
+    border-top: 1px dashed #cbd6e5;
+  }
+  
+  .efficiency-chart svg {
+    position: absolute;
+  
+    inset: 0;
+  
+    width: 100%;
+    height: 100%;
+  }
+  
+  .chart-dates {
+    display: flex;
+  
+    justify-content: space-between;
+  
+    margin-top: 7px;
+  
+    color: #a1afc1;
+  
+    font-size: 5px;
+  }
+  
+  
+  /* =========================================
+     FINANCIAL EXPOSURE
+  ========================================= */
+  
+  .financial-card {
+    padding-top: 17px;
+  }
+  
+  .financial-heading {
+    color: #9aaac0;
+  
+    font-size: 6px;
+  
+    letter-spacing: 0.8px;
+  }
+  
+  .financial-card > p {
+    margin: 5px 0 16px;
+  
+    color: #8b9aaf;
+  
+    font-size: 6px;
+  }
+  
+  .financial-row {
+    display: flex;
+  
+    justify-content: space-between;
+  
+    margin: 12px 0;
+  
+    color: #55647b;
+  
+    font-size: 8px;
+  }
+  
+  .financial-row strong {
+    color: #2454a6;
+  
+    font-size: 8px;
+  }
+  
+  
+  /* =========================================
+     ARROWS
+  ========================================= */
+  
+  .dashboard-arrows {
+    display: flex;
+  
+    justify-content: center;
+  
+    gap: 12px;
+  
+    padding-bottom: 5px;
+  }
+  
+  .dashboard-arrows button {
+    width: 31px;
+    height: 31px;
+  
+    border: none;
+  
+    border-radius: 50%;
+  
+    background: #d9dde4;
+  
+    color: #2454a6;
+  
+    font-size: 27px;
+  
+    line-height: 1;
+  
+    cursor: pointer;
+  }
+  
+  .dashboard-arrows button:last-child {
+    background: #0649a9;
+  
+    color: #ffffff;
+  }
+  
+  .dashboard-arrows button:hover {
+    transform: scale(1.05);
+  }
+  
+  
+  /* =========================================
+     RESPONSIVE
+  ========================================= */
+  
+  @media (max-width: 900px) {
+  
+    .dashboard-navbar {
+      padding: 0 25px;
+    }
+  
+    .dashboard-content {
+      padding: 30px 20px;
+    }
+  
+    .boiler-overview {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  
+    .boiler-name {
+      grid-column: span 2;
+    }
+  
+    .boiler-map {
+      grid-template-columns: 1fr;
+    }
+  
+    .critical-cards {
       grid-template-columns: repeat(2, 1fr);
     }
   
-    .component-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  
-    .charts-grid {
+    .bottom-analysis {
       grid-template-columns: 1fr;
     }
   }
   
-  @media (max-width: 650px) {
-    .dashboard-header {
-      padding: 22px;
+  
+  @media (max-width: 600px) {
+  
+    .dashboard-navbar {
+      height: auto;
+  
+      padding: 18px 20px;
+  
+      flex-direction: column;
+  
+      gap: 15px;
     }
   
-    .dashboard-header h1 {
-      font-size: 21px;
+    .dashboard-navbar nav {
+      gap: 18px;
     }
   
-    .plant-info {
-      display: none;
+    .dashboard-navbar nav a {
+      font-size: 12px;
     }
   
-    .dashboard-main {
-      padding: 25px 18px;
+    .boiler-overview {
+      grid-template-columns: 1fr 1fr;
     }
   
-    .parameter-grid,
-    .component-grid {
+    .boiler-name {
+      grid-column: span 2;
+  
+      border-right: none;
+    }
+  
+    .critical-cards {
       grid-template-columns: 1fr;
     }
   
-    .efficiency-table {
-      display: block;
-      overflow-x: auto;
+    .risk-section {
+      padding: 20px 15px;
     }
   }

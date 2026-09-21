@@ -1,0 +1,579 @@
+.problem-page {
+    min-height: 100vh;
+    background: #f4f8fc;
+    color: #172033;
+  }
+  
+  /* =========================
+     NAVBAR
+  ========================= */
+  
+  .problem-navbar {
+    height: 72px;
+    background: #ffffff;
+    border-bottom: 1px solid #dce5ef;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 55px;
+    box-sizing: border-box;
+  }
+  
+  .problem-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 21px;
+    font-weight: 700;
+    color: #172033;
+  }
+  
+  .problem-logo span {
+    font-size: 28px;
+    color: #2454a6;
+  }
+  
+  .problem-navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+  }
+  
+  .problem-navbar nav a {
+    text-decoration: none;
+    color: #667085;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 25px 0;
+  }
+  
+  .problem-navbar nav a:hover {
+    color: #2454a6;
+  }
+  
+  .problem-navbar nav a.active {
+    color: #2454a6;
+    font-weight: 700;
+    border-bottom: 3px solid #2454a6;
+  }
+  
+  /* =========================
+     MAIN CONTENT
+  ========================= */
+  
+  .problem-content {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 35px 70px;
+  }
+  
+  /* =========================
+     HERO
+  ========================= */
+  
+  .problem-hero {
+    min-height: 330px;
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 18px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(30, 60, 90, 0.06);
+  }
+  
+  .problem-hero-text {
+    padding: 48px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .problem-hero-text h1 {
+    margin: 0;
+    font-size: 56px;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    color: #172033;
+  }
+  
+  .problem-hero-text h1 span {
+    color: #2454a6;
+  }
+  
+  .problem-tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+  }
+  
+  .problem-tabs button {
+    border: 1px solid #d5dfeb;
+    background: #f7faff;
+    color: #667085;
+    padding: 11px 17px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .problem-tabs button.selected {
+    background: #e8f0ff;
+    border-color: #2454a6;
+    color: #2454a6;
+    font-weight: 700;
+  }
+  
+  .problem-hero-image {
+    background: #eaf2fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .boiler-image-placeholder {
+    font-size: 120px;
+  }
+  
+  /* =========================
+     CAUSES
+  ========================= */
+  
+  .causes-section {
+    margin-top: 55px;
+  }
+  
+  .causes-section h2,
+  .financial-problem h2,
+  .why-section h2 {
+    margin: 0;
+    color: #172033;
+    font-size: 34px;
+    line-height: 1.2;
+  }
+  
+  .section-description {
+    margin: 12px 0 30px;
+    color: #667085;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  
+  .cause-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  
+  .cause-card {
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 13px;
+    padding: 25px;
+    min-height: 170px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+  }
+  
+  .cause-card:hover {
+    transform: translateY(-3px);
+    border-color: #8eb1df;
+    box-shadow: 0 7px 20px rgba(30, 60, 90, 0.08);
+  }
+  
+  .cause-card.selected-card {
+    border: 2px solid #2454a6;
+    background: #f8fbff;
+  }
+  
+  .cause-card h3 {
+    margin: 0 0 12px;
+    color: #172033;
+    font-size: 19px;
+  }
+  
+  .cause-card p {
+    margin: 0;
+    color: #667085;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  
+  .cause-card strong {
+    display: inline-block;
+    margin-top: 17px;
+    color: #2454a6;
+    font-size: 13px;
+  }
+  
+  /* =========================
+     IMPACT BOX
+  ========================= */
+  
+  .impact-box {
+    margin-top: 25px;
+    background: #edf5ff;
+    border: 1px solid #c9dcf4;
+    border-radius: 15px;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+  }
+  
+  .impact-box h3 {
+    margin: 0 0 12px;
+    font-size: 21px;
+    color: #172033;
+  }
+  
+  .impact-box p {
+    margin: 0;
+    color: #536174;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  
+  .impact-list {
+    border-left: 1px solid #c7d8ec;
+    padding-left: 30px;
+  }
+  
+  .impact-list span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2454a6;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+  }
+  
+  .impact-list p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #536174;
+  }
+  
+  /* =========================
+     FINANCIAL IMPACT
+  ========================= */
+  
+  .financial-problem {
+    margin-top: 65px;
+  }
+  
+  .financial-problem > p {
+    color: #667085;
+    font-size: 17px;
+    margin: 12px 0 28px;
+  }
+  
+  .financial-problem-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+  }
+  
+  .financial-problem-grid > div {
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 13px;
+    padding: 23px 18px;
+    min-height: 135px;
+    box-sizing: border-box;
+  }
+  
+  .financial-problem-grid span {
+    display: block;
+    color: #7a8699;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    line-height: 1.4;
+  }
+  
+  .financial-problem-grid strong {
+    display: block;
+    margin-top: 12px;
+    color: #2454a6;
+    font-size: 25px;
+  }
+  
+  .financial-problem-grid small {
+    display: block;
+    margin-top: 7px;
+    color: #7a8699;
+    font-size: 12px;
+  }
+  
+  /* =========================
+     WHY & HOW
+  ========================= */
+  
+  .why-section {
+    margin-top: 65px;
+  }
+  
+  .why-section > p {
+    color: #667085;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 12px 0 28px;
+  }
+  
+  .why-box {
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 15px;
+    padding: 32px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+  }
+  
+  .why-text h3 {
+    margin: 0 0 18px;
+    font-size: 22px;
+    color: #172033;
+  }
+  
+  .why-text p {
+    margin: 12px 0;
+    color: #536174;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  
+  .why-image {
+    min-height: 230px;
+    border-radius: 12px;
+    background: #eaf2fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 95px;
+  }
+  
+  /* =========================
+     PROCESS
+  ========================= */
+  
+  .process-box {
+    margin-top: 25px;
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 15px;
+    padding: 30px;
+  }
+  
+  .process-box h3 {
+    margin: 0 0 25px;
+    font-size: 22px;
+    color: #172033;
+  }
+  
+  .process-flow {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+  }
+  
+  .process-flow > div {
+    position: relative;
+    background: #f5f8fc;
+    border: 1px solid #dce5ef;
+    border-radius: 10px;
+    padding: 18px;
+    min-height: 110px;
+  }
+  
+  .process-flow strong {
+    display: block;
+    color: #2454a6;
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  
+  .process-flow span {
+    display: block;
+    color: #667085;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  
+  /* =========================
+     BOTTOM MESSAGE
+  ========================= */
+  
+  .problem-message {
+    margin-top: 45px;
+    padding: 28px 30px;
+    background: #173b72;
+    border-radius: 15px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .problem-message strong {
+    font-size: 17px;
+  }
+  
+  .problem-message span {
+    font-size: 15px;
+    color: #d9e7fb;
+  }
+  
+  .problem-message button {
+    margin-left: auto;
+    background: #ffffff;
+    color: #2454a6;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  /* =========================
+     ARROWS
+  ========================= */
+  
+  .problem-arrows {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+  }
+  
+  .problem-arrows button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid #d5dfeb;
+    background: #ffffff;
+    color: #2454a6;
+    font-size: 25px;
+    cursor: pointer;
+  }
+  
+  /* =========================
+     RESPONSIVE
+  ========================= */
+  
+  @media (max-width: 1000px) {
+    .problem-navbar {
+      padding: 0 25px;
+    }
+  
+    .problem-navbar nav {
+      gap: 20px;
+    }
+  
+    .problem-content {
+      padding: 30px 20px 50px;
+    }
+  
+    .problem-hero {
+      grid-template-columns: 1fr;
+    }
+  
+    .problem-hero-image {
+      min-height: 220px;
+    }
+  
+    .cause-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .financial-problem-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .process-flow {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 650px) {
+    .problem-navbar {
+      height: auto;
+      padding: 18px 20px;
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .problem-navbar nav {
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  
+    .problem-navbar nav a {
+      padding: 5px 0;
+    }
+  
+    .problem-hero-text {
+      padding: 32px 25px;
+    }
+  
+    .problem-hero-text h1 {
+      font-size: 40px;
+    }
+  
+    .causes-section h2,
+    .financial-problem h2,
+    .why-section h2 {
+      font-size: 28px;
+    }
+  
+    .cause-grid,
+    .financial-problem-grid,
+    .process-flow {
+      grid-template-columns: 1fr;
+    }
+  
+    .impact-box,
+    .why-box {
+      grid-template-columns: 1fr;
+    }
+  
+    .impact-list {
+      border-left: none;
+      border-top: 1px solid #c7d8ec;
+      padding-left: 0;
+      padding-top: 20px;
+    }
+  
+    .problem-message {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .problem-message button {
+      margin-left: 0;
+    }
+  }
+  .why-image {
+    min-height: 230px;
+    border-radius: 12px;
+    background: #eaf2fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .why-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
